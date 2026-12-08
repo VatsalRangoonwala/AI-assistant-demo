@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"aibos-phase6-demo/internal/ai"
-	"aibos-phase6-demo/internal/domain"
-	"aibos-phase6-demo/internal/service"
+	"AI-assistant-demo/internal/ai"
+	"AI-assistant-demo/internal/domain"
+	"AI-assistant-demo/internal/service"
 )
 
 func loadEnvFile(path string) {
@@ -194,7 +194,7 @@ func main() {
 		writeJSON(w, http.StatusOK, map[string]string{"message": msg})
 	})
 
-	log.Printf("AI-BOS Phase 6 Sandbox running at http://localhost:%s (Model: %s)", port, model)
+	log.Printf("AI Business Assistant Demo running at http://localhost:%s (Model: %s)", port, model)
 	log.Fatal(http.ListenAndServe(":"+port, mux))
 }
 

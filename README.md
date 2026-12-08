@@ -27,7 +27,7 @@ A lightweight, zero-dependency Go web application demonstrating production patte
 ## Project Structure
 
 ```text
-ai-assistant-demo/
+AI-assistant-demo/
 ├── go.mod
 ├── .env
 ├── cmd/

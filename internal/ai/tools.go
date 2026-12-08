@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"aibos-phase6-demo/internal/domain"
-	"aibos-phase6-demo/internal/service"
+	"AI-assistant-demo/internal/domain"
+	"AI-assistant-demo/internal/service"
 )
 
 // AllowedTools filters tool definitions by user role before sending schemas to the LLM.

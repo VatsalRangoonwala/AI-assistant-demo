@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"aibos-phase6-demo/internal/domain"
+	"AI-assistant-demo/internal/domain"
 )
 
 type Store struct {

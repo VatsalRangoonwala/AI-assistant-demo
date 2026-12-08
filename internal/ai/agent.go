@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"aibos-phase6-demo/internal/domain"
-	"aibos-phase6-demo/internal/service"
+	"AI-assistant-demo/internal/domain"
+	"AI-assistant-demo/internal/service"
 )
 
 type ToolTrace struct {
@@ -53,7 +53,7 @@ func (a *Agent) Run(ctx context.Context, user domain.UserContext, history []Mess
 func (a *Agent) RunStream(ctx context.Context, user domain.UserContext, history []Message, userPrompt string, emit func(StreamEvent)) error {
 	biz := a.store.Businesses[user.BusinessID]
 
-	systemPrompt := fmt.Sprintf(`You are AI-BOS Assistant, a secure business operations copilot.
+	systemPrompt := fmt.Sprintf(`You are Business Operations Assistant, a secure business operations copilot.
 Active Context:
 - Business: %s (ID: %s)
 - User: %s | Role: %s
